@@ -3,4 +3,3 @@
 🌱 I am proficient in R, Nextflow, Python, Perl<br>
 📫 How to reach me: jtremblay514@gmail.com<br>
 🖖 https://observablehq.com/@jtremblay<br>
-🖖 https://bitbucket.org/jtremblay514/nrc_pipeline_public<br>
